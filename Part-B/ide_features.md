@@ -19,8 +19,6 @@
 ## Conclusion
 
 > Using these IDE features throughout this assignment taught me that programming is as much about managing your development environment as it is about writing logic. Features like syntax highlighting, integrated execution tools, and real-time code suggestions minimize the mechanical frustrations of syntax errors and environmental friction, allowing me to focus on problem-solving. Knowing that the IDE is actively scanning for errors and streamlining my workflow gives me much more confidence as a new programmer, and I look forward to leveraging these tools to build more complex, organized projects in my future programming work.
->
-> ---
 
 ## References
 

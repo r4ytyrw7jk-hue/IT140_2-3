@@ -16,13 +16,13 @@ Output:
 
 Typical usage example:
     Input prompt and original name-input example.
-        What is your name? Alice
+        What is your name? Emerson
 
     Input prompt and original age-input example.
-        What is your age? 30
+        How old are you? 30
 
     Resulting output from those inputs.
-        Hello, Alice! You were born in approximately 1993.
+        Hello, Emerson! You were born in approximately 1993.
 """
 
 # === Imports ===
